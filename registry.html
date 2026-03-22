@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Registre des IDs bonus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="shell">
+    <a class="back-link" href="./index.html">Retour</a>
+
+    <section class="hero-card compact">
+      <p class="eyebrow">Registre</p>
+      <h1>Vérification et sauvegarde des IDs bonus</h1>
+      <p class="hero-copy">
+        Vérifie immédiatement si un ID existe déjà. Si l'ID est libre, tu peux l'enregistrer dans la base indépendante.
+      </p>
+    </section>
+
+    <section class="panel">
+      <label class="field">
+        <span>ID à vérifier</span>
+        <input id="registryIdInput" type="text" placeholder="CLIENT000001" autocomplete="off">
+      </label>
+
+      <div class="button-row">
+        <button id="checkBtn" class="primary-btn" type="button">Vérifier</button>
+        <button id="saveBtn" class="secondary-btn" type="button" disabled>Sauvegarder</button>
+      </div>
+
+      <div id="registryStatusCard" class="status-card muted">
+        <p id="registryStatusTitle" class="status-title">En attente</p>
+        <p id="registryStatusText" class="status-copy">Rentre un ID puis lance la vérification.</p>
+      </div>
+    </section>
+
+    <section class="panel small">
+      <p class="eyebrow">Info</p>
+      <p class="info-copy">
+        La collection utilisée est <strong>welcomeBonusIds</strong>. Chaque document est enregistré avec l'ID comme nom
+        de document, plus quelques métadonnées utiles.
+      </p>
+      <p id="registryMeta" class="meta-copy">Aucune vérification effectuée.</p>
+    </section>
+  </main>
+
+  <script type="module" src="./registry.js"></script>
+</body>
+</html>

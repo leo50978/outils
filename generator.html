@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Générateur d'image bonus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="shell">
+    <a class="back-link" href="./index.html">Retour</a>
+
+    <section class="hero-card compact">
+      <p class="eyebrow">Générateur</p>
+      <h1>Image bonus à envoyer sur WhatsApp</h1>
+      <p class="hero-copy">
+        Rentre un ID client ou génère-en un. L'outil crée ensuite une image PNG propre avec le texte du bonus.
+      </p>
+    </section>
+
+    <section class="panel">
+      <div class="field-row">
+        <label class="field">
+          <span>ID client</span>
+          <input id="clientIdInput" type="text" placeholder="CLIENT000001" autocomplete="off">
+        </label>
+
+        <button id="randomIdBtn" class="secondary-btn" type="button">ID auto</button>
+      </div>
+
+      <div class="button-row">
+        <button id="generateBtn" class="primary-btn" type="button">Générer l'image</button>
+        <button id="downloadBtn" class="secondary-btn" type="button" disabled>Télécharger PNG</button>
+      </div>
+
+      <p id="generatorStatus" class="status-text muted">Prêt à générer une nouvelle image.</p>
+    </section>
+
+    <section class="preview-panel">
+      <div class="preview-head">
+        <p class="eyebrow">Aperçu</p>
+        <p id="previewId" class="preview-id">Aucun ID généré</p>
+      </div>
+      <canvas id="bonusCanvas" class="bonus-canvas" width="1080" height="1080"></canvas>
+    </section>
+  </main>
+
+  <script type="module" src="./generator.js"></script>
+</body>
+</html>
